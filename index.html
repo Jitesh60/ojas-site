@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>DawaSaathi · दवा साथी – medicine reminders in Hindi and English</title>
   <meta name="description" content="DawaSaathi is a simple medicine reminder app for older adults and their families. Large text, Hindi and English, works without internet.">
+  <meta name="theme-color" content="#0B6E63">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DawaSaathi · दवा साथी – never miss a medicine">
+  <meta property="og:description" content="A simple medicine reminder for older adults and their families. Big text, Hindi and English, works without internet.">
+  <meta property="og:image" content="icon.png">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,8 +26,9 @@
       <span data-en>DawaSaathi</span><span data-hi lang="hi" hidden>दवा साथी</span>
     </a>
     <nav class="links">
+      <a href="#how" data-en>How it works</a><a href="#how-hi" data-hi lang="hi" hidden>कैसे चलता है</a>
+      <a href="#faq" data-en>Questions</a><a href="#faq-hi" data-hi lang="hi" hidden>सवाल</a>
       <a href="privacy.html"><span data-en>Privacy</span><span data-hi lang="hi" hidden>गोपनीयता</span></a>
-      <a href="terms.html"><span data-en>Terms</span><span data-hi lang="hi" hidden>शर्तें</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Language / भाषा">
       <button type="button" data-set="en" aria-pressed="true">English</button>
@@ -30,55 +37,211 @@
   </div>
 </header>
 
-<main class="wrap">
-  <!-- English -->
+<main>
+  <!-- ============ English ============ -->
   <div data-en>
-    <section class="hero">
+    <section class="hero wrap">
       <div>
-        <span class="pill">Android · Pilot</span>
+        <span class="pill">Free · Android · Hindi &amp; English</span>
         <h1>Never miss a medicine, in your own language.</h1>
-        <p>DawaSaathi is a simple medicine reminder for older adults, people with disabilities and the families who help them. Big text, big buttons, Hindi and English, and reminders that work without internet.</p>
-        <a class="cta" href="#features">See what it does</a>
+        <p>DawaSaathi is a simple medicine reminder for older adults, people with disabilities and the families who help them. Big text, big buttons, and reminders that work without internet.</p>
+        <div class="actions">
+          <a class="cta" href="#get">Get DawaSaathi</a>
+          <a class="cta ghost" href="#how">How it works</a>
+        </div>
+        <ul class="ticks">
+          <li>No ads, no tracking</li>
+          <li>Works offline</li>
+          <li>Never changes a dose</li>
+        </ul>
       </div>
-      <img src="icon.png" alt="DawaSaathi app icon">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="clock">8:00</div>
+          <div class="date">Monday</div>
+          <div class="notif">
+            <div class="n-head"><img src="icon.png" alt=""> DawaSaathi · now</div>
+            <div class="n-title">Time for Metformin</div>
+            <div class="n-body">1 tablet · after breakfast</div>
+            <div class="n-actions"><span>Taken</span><span>Later</span><span>Skip</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <h2 class="section" id="features">What it does</h2>
-    <div class="features">
-      <div class="card"><div class="ico" aria-hidden="true">⏰</div><h3>Reminders on time</h3><p>Each medicine rings at its own times, 1 to 6 times a day, every day or on chosen days.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>Taken, Later, Skip</h3><p>Answer straight from the notification. “Later” asks again after 5, 10, 15 or 30 minutes.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">📴</div><h3>Works offline</h3><p>Reminders need no internet and come back after the phone restarts.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🔤</div><h3>Easy to read</h3><p>Large text, an extra-large size, high contrast and screen-reader labels on every button.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">📋</div><h3>Copied from the prescription</h3><p>You enter the dose your doctor gave. The app never suggests or changes a dose.</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">☁️</div><h3>Safe backup</h3><p>Sign in with email and get everything back on a new phone. Only you can see your data.</p></div>
-    </div>
+    <section class="band">
+      <div class="wrap stats">
+        <div><strong>1–6</strong><span>reminders a day for each medicine</span></div>
+        <div><strong>2</strong><span>languages: Hindi and English</span></div>
+        <div><strong>0</strong><span>internet needed for reminders</span></div>
+        <div><strong>0</strong><span>ads or trackers</span></div>
+      </div>
+    </section>
 
-    <p class="note"><strong>DawaSaathi is a reminder tool, not a medical device.</strong> It does not give medical advice. If you miss a dose, ask your doctor or pharmacist what to do. In an emergency, call 112.</p>
+    <section class="wrap" id="how">
+      <h2 class="section">How it works</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><h3>Add a medicine</h3><p>Copy the name, dose and times from the prescription. Choose every day or only some days.</p></li>
+        <li><span class="num">2</span><h3>The phone rings</h3><p>At each time, a reminder shows the medicine and dose, even with no internet.</p></li>
+        <li><span class="num">3</span><h3>Tap one button</h3><p>Taken, Later or Skip, right from the notification. “Later” asks again after 5 to 30 minutes.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section">Made for the people who need it most</h2>
+      <div class="who">
+        <div class="card"><div class="ico" aria-hidden="true">👵</div><h3>Older adults</h3><p>Large text, an extra-large size, high contrast and simple screens with nothing extra.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">♿</div><h3>People with disabilities</h3><p>Big buttons and screen-reader labels on every button.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">👨‍👩‍👧</div><h3>Families and carers</h3><p>Set it up once on a parent’s phone. Sign in on a new phone and everything comes back.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section">What it does</h2>
+      <div class="features">
+        <div class="card"><div class="ico" aria-hidden="true">⏰</div><h3>Reminders on time</h3><p>Each medicine rings at its own times, 1 to 6 times a day, every day or on chosen days.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>Taken, Later, Skip</h3><p>Answer straight from the notification. “Later” asks again after 5, 10, 15 or 30 minutes.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">📴</div><h3>Works offline</h3><p>Reminders need no internet and come back after the phone restarts.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">🔤</div><h3>Easy to read</h3><p>Large text, an extra-large size, high contrast and screen-reader labels on every button.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">📋</div><h3>Copied from the prescription</h3><p>You enter the dose your doctor gave. The app never suggests or changes a dose.</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">☁️</div><h3>Safe backup</h3><p>Sign in with email and get everything back on a new phone. Only you can see your data.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap privacy-band">
+      <div>
+        <h2>Your health data stays yours</h2>
+        <p>Your medicines are kept on your phone and in a private backup that only you can read. Nothing is shared or sold, and there are no ads. You can delete everything from Settings at any time.</p>
+      </div>
+      <a class="cta ghost" href="privacy.html">Read the privacy policy</a>
+    </section>
+
+    <section class="wrap" id="faq">
+      <h2 class="section">Questions</h2>
+      <div class="faq">
+        <details><summary>Is DawaSaathi free?</summary><p>Yes. The pilot version is free, with no ads.</p></details>
+        <details><summary>Does it need internet?</summary><p>No. Reminders ring without internet. Internet is only used to keep your backup up to date.</p></details>
+        <details><summary>Will it tell me what dose to take?</summary><p>No. You enter the dose exactly as your doctor or pharmacist prescribed. DawaSaathi never suggests or changes a dose, and it does not give medical advice.</p></details>
+        <details><summary>What if I change my phone?</summary><p>Install DawaSaathi on the new phone and sign in with the same email. Your medicines come back.</p></details>
+        <details><summary>Why did a reminder not ring?</summary><p>Check that notifications are on for DawaSaathi and that a battery saver is not stopping the app. A reminder cannot ring if the phone is off. For medicines where a missed dose is dangerous, keep another way to remember as well.</p></details>
+        <details><summary>Which phones does it work on?</summary><p>Android phones. There is no iPhone version yet.</p></details>
+      </div>
+    </section>
+
+    <section class="wrap" id="get">
+      <div class="get">
+        <img src="icon.png" alt="">
+        <div>
+          <h2>Get DawaSaathi</h2>
+          <p>DawaSaathi is in a pilot on Android and is coming soon to app stores. To join the pilot now, ask the person or organisation running it in your area.</p>
+        </div>
+      </div>
+    </section>
+
+    <p class="wrap"><span class="note"><strong>DawaSaathi is a reminder tool, not a medical device.</strong> It does not give medical advice. If you miss a dose, ask your doctor or pharmacist what to do. In an emergency, call 112.</span></p>
   </div>
 
-  <!-- Hindi -->
+  <!-- ============ Hindi ============ -->
   <div data-hi lang="hi" hidden>
-    <section class="hero">
+    <section class="hero wrap">
       <div>
-        <span class="pill">Android · पायलट</span>
+        <span class="pill">मुफ़्त · Android · हिंदी और अंग्रेज़ी</span>
         <h1>कोई दवा न छूटे, आपकी अपनी भाषा में।</h1>
-        <p>दवा साथी बुज़ुर्गों, दिव्यांग लोगों और उनकी मदद करने वाले परिवारों के लिए दवा याद दिलाने वाला आसान ऐप है। बड़े अक्षर, बड़े बटन, हिंदी और अंग्रेज़ी, और ऐसे रिमाइंडर जो बिना इंटरनेट के चलते हैं।</p>
-        <a class="cta" href="#features-hi">देखें यह क्या करता है</a>
+        <p>दवा साथी बुज़ुर्गों, दिव्यांग लोगों और उनकी मदद करने वाले परिवारों के लिए दवा याद दिलाने वाला आसान ऐप है। बड़े अक्षर, बड़े बटन, और ऐसे रिमाइंडर जो बिना इंटरनेट के चलते हैं।</p>
+        <div class="actions">
+          <a class="cta" href="#get-hi">दवा साथी पाएँ</a>
+          <a class="cta ghost" href="#how-hi">कैसे चलता है</a>
+        </div>
+        <ul class="ticks">
+          <li>कोई विज्ञापन या ट्रैकिंग नहीं</li>
+          <li>बिना इंटरनेट</li>
+          <li>खुराक कभी नहीं बदलता</li>
+        </ul>
       </div>
-      <img src="icon.png" alt="दवा साथी ऐप का आइकन">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="clock">8:00</div>
+          <div class="date">सोमवार</div>
+          <div class="notif">
+            <div class="n-head"><img src="icon.png" alt=""> दवा साथी · अभी</div>
+            <div class="n-title">मेटफ़ॉर्मिन का समय</div>
+            <div class="n-body">1 गोली · नाश्ते के बाद</div>
+            <div class="n-actions"><span>ले ली</span><span>बाद में</span><span>छोड़ें</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <h2 class="section" id="features-hi">यह क्या करता है</h2>
-    <div class="features">
-      <div class="card"><div class="ico" aria-hidden="true">⏰</div><h3>समय पर याद</h3><p>हर दवा अपने समय पर बजती है, दिन में 1 से 6 बार, हर दिन या चुने हुए दिनों पर।</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>ले ली, बाद में, छोड़ें</h3><p>सूचना से ही जवाब दें। “बाद में” 5, 10, 15 या 30 मिनट बाद फिर पूछता है।</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">📴</div><h3>बिना इंटरनेट</h3><p>रिमाइंडर को इंटरनेट नहीं चाहिए, और फ़ोन दोबारा चालू होने पर भी चलते रहते हैं।</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">🔤</div><h3>पढ़ने में आसान</h3><p>बड़े अक्षर, और भी बड़ा आकार, हाई कॉन्ट्रास्ट और हर बटन पर स्क्रीन-रीडर लेबल।</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">📋</div><h3>पर्चे से लिखी दवा</h3><p>आप वही खुराक लिखते हैं जो डॉक्टर ने बताई। ऐप कभी खुराक न सुझाता है, न बदलता है।</p></div>
-      <div class="card"><div class="ico" aria-hidden="true">☁️</div><h3>सुरक्षित बैकअप</h3><p>ईमेल से साइन इन करें और नए फ़ोन में सब वापस पाएँ। आपका डेटा सिर्फ़ आप देख सकते हैं।</p></div>
-    </div>
+    <section class="band">
+      <div class="wrap stats">
+        <div><strong>1–6</strong><span>हर दवा के लिए दिन में रिमाइंडर</span></div>
+        <div><strong>2</strong><span>भाषाएँ: हिंदी और अंग्रेज़ी</span></div>
+        <div><strong>0</strong><span>रिमाइंडर के लिए इंटरनेट की ज़रूरत</span></div>
+        <div><strong>0</strong><span>विज्ञापन या ट्रैकर</span></div>
+      </div>
+    </section>
 
-    <p class="note"><strong>दवा साथी याद दिलाने का साधन है, कोई चिकित्सा उपकरण नहीं।</strong> यह चिकित्सा सलाह नहीं देता। खुराक छूट जाए तो अपने डॉक्टर या फ़ार्मासिस्ट से पूछें। आपात स्थिति में 112 पर कॉल करें।</p>
+    <section class="wrap" id="how-hi">
+      <h2 class="section">कैसे चलता है</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><h3>दवा जोड़ें</h3><p>पर्चे से दवा का नाम, खुराक और समय लिखें। हर दिन या कुछ चुने हुए दिन चुनें।</p></li>
+        <li><span class="num">2</span><h3>फ़ोन बजता है</h3><p>हर समय पर रिमाइंडर दवा और खुराक दिखाता है, बिना इंटरनेट के भी।</p></li>
+        <li><span class="num">3</span><h3>एक बटन दबाएँ</h3><p>सूचना से ही ले ली, बाद में या छोड़ें। “बाद में” 5 से 30 मिनट बाद फिर पूछता है।</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section">उनके लिए बना जिन्हें इसकी सबसे ज़्यादा ज़रूरत है</h2>
+      <div class="who">
+        <div class="card"><div class="ico" aria-hidden="true">👵</div><h3>बुज़ुर्ग</h3><p>बड़े अक्षर, और भी बड़ा आकार, हाई कॉन्ट्रास्ट और बिना फ़ालतू चीज़ों वाली आसान स्क्रीन।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">♿</div><h3>दिव्यांग लोग</h3><p>बड़े बटन और हर बटन पर स्क्रीन-रीडर लेबल।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">👨‍👩‍👧</div><h3>परिवार और देखभाल करने वाले</h3><p>माता-पिता के फ़ोन में एक बार सेट करें। नए फ़ोन में साइन इन करें और सब वापस आ जाता है।</p></div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="section">यह क्या करता है</h2>
+      <div class="features">
+        <div class="card"><div class="ico" aria-hidden="true">⏰</div><h3>समय पर याद</h3><p>हर दवा अपने समय पर बजती है, दिन में 1 से 6 बार, हर दिन या चुने हुए दिनों पर।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">✅</div><h3>ले ली, बाद में, छोड़ें</h3><p>सूचना से ही जवाब दें। “बाद में” 5, 10, 15 या 30 मिनट बाद फिर पूछता है।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">📴</div><h3>बिना इंटरनेट</h3><p>रिमाइंडर को इंटरनेट नहीं चाहिए, और फ़ोन दोबारा चालू होने पर भी चलते रहते हैं।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">🔤</div><h3>पढ़ने में आसान</h3><p>बड़े अक्षर, और भी बड़ा आकार, हाई कॉन्ट्रास्ट और हर बटन पर स्क्रीन-रीडर लेबल।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">📋</div><h3>पर्चे से लिखी दवा</h3><p>आप वही खुराक लिखते हैं जो डॉक्टर ने बताई। ऐप कभी खुराक न सुझाता है, न बदलता है।</p></div>
+        <div class="card"><div class="ico" aria-hidden="true">☁️</div><h3>सुरक्षित बैकअप</h3><p>ईमेल से साइन इन करें और नए फ़ोन में सब वापस पाएँ। आपका डेटा सिर्फ़ आप देख सकते हैं।</p></div>
+      </div>
+    </section>
+
+    <section class="wrap privacy-band">
+      <div>
+        <h2>आपकी सेहत की जानकारी सिर्फ़ आपकी</h2>
+        <p>आपकी दवाएँ आपके फ़ोन में और एक निजी बैकअप में रहती हैं जिसे सिर्फ़ आप पढ़ सकते हैं। कुछ भी साझा या बेचा नहीं जाता, और कोई विज्ञापन नहीं है। आप सेटिंग्स से कभी भी सब कुछ मिटा सकते हैं।</p>
+      </div>
+      <a class="cta ghost" href="privacy.html">गोपनीयता नीति पढ़ें</a>
+    </section>
+
+    <section class="wrap" id="faq-hi">
+      <h2 class="section">सवाल</h2>
+      <div class="faq">
+        <details><summary>क्या दवा साथी मुफ़्त है?</summary><p>हाँ। पायलट वर्शन मुफ़्त है, और इसमें कोई विज्ञापन नहीं है।</p></details>
+        <details><summary>क्या इंटरनेट चाहिए?</summary><p>नहीं। रिमाइंडर बिना इंटरनेट के बजते हैं। इंटरनेट सिर्फ़ आपका बैकअप अपडेट रखने के लिए इस्तेमाल होता है।</p></details>
+        <details><summary>क्या यह बताएगा कि कितनी खुराक लेनी है?</summary><p>नहीं। आप वही खुराक लिखते हैं जो डॉक्टर या फ़ार्मासिस्ट ने बताई। दवा साथी कभी खुराक न सुझाता है, न बदलता है, और कोई चिकित्सा सलाह नहीं देता।</p></details>
+        <details><summary>फ़ोन बदलने पर क्या होगा?</summary><p>नए फ़ोन में दवा साथी इंस्टॉल करें और उसी ईमेल से साइन इन करें। आपकी दवाएँ वापस आ जाएँगी।</p></details>
+        <details><summary>रिमाइंडर क्यों नहीं बजा?</summary><p>देखें कि दवा साथी के लिए सूचनाएँ चालू हैं और बैटरी सेवर ऐप को रोक नहीं रहा। फ़ोन बंद हो तो रिमाइंडर नहीं बज सकता। जिन दवाओं का छूटना ख़तरनाक है, उनके लिए याद रखने का कोई और तरीका भी रखें।</p></details>
+        <details><summary>यह किन फ़ोन पर चलता है?</summary><p>Android फ़ोन पर। iPhone वर्शन अभी नहीं है।</p></details>
+      </div>
+    </section>
+
+    <section class="wrap" id="get-hi">
+      <div class="get">
+        <img src="icon.png" alt="">
+        <div>
+          <h2>दवा साथी पाएँ</h2>
+          <p>दवा साथी अभी Android पर पायलट में है और जल्द ही ऐप स्टोर पर आएगा। अभी पायलट में शामिल होने के लिए अपने इलाके में इसे चलाने वाले व्यक्ति या संस्था से पूछें।</p>
+        </div>
+      </div>
+    </section>
+
+    <p class="wrap"><span class="note"><strong>दवा साथी याद दिलाने का साधन है, कोई चिकित्सा उपकरण नहीं।</strong> यह चिकित्सा सलाह नहीं देता। खुराक छूट जाए तो अपने डॉक्टर या फ़ार्मासिस्ट से पूछें। आपात स्थिति में 112 पर कॉल करें।</span></p>
   </div>
 </main>
 
